@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">
+<title>DarbyDesks · Independent research applications</title><style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#183d36;background:#f7f6f0;margin:0}main{width:min(1160px,92%);margin:auto}header,section,footer,article>div{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{margin:24px 0 0;border-bottom:1px solid #c4cfc3;padding-bottom:20px}b{display:flex;align-items:center;gap:9px;font:600 1.65rem Georgia,serif;letter-spacing:-.8px}small,output{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;color:#555f55}
+h1,h2,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.04em}h1{font-size:clamp(43px,5.4vw,74px);margin:36px 0 14px}em{color:#963e2b}main>p{max-width:720px;color:#475951;font-size:1.08rem}
+section{margin:27px 0 20px}input{padding:12px 15px;border:1px solid #aab9ac;background:#fffefa;border-radius:7px;width:min(100%,420px);font:inherit;color:inherit}a:focus-visible,input:focus-visible{outline:3px solid #ac5622;outline-offset:4px}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}article{padding:20px;display:flex;flex-direction:column;gap:12px;border:1px solid #cdd7ca;background:#fffefa;border-radius:12px;overflow-wrap:anywhere}article[hidden]{display:none}article>div small:first-child{color:#93432f}
+h2{font-size:29px}article p{color:#495d54;font-size:15px;flex:1}a{color:#14554b;text-underline-offset:4px;font-weight:650}a:hover{color:#933e2a}footer{padding:23px 0 42px;color:#45574f;font-size:14px}
+@media(max-width:920px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){#grid{grid-template-columns:1fr}h1{margin-top:24px}article{gap:9px}header small{display:none}}
+</style></head>
+<body><main><header><b><svg viewBox="0 0 40 40" width="35" height="35" aria-hidden="true"><path d="M4 3h11c25 0 25 34 0 34H4L16 20Z" fill="#164d47"/><path d="M16 3l8 17-8 17L7 20Z" fill="#c8774a"/></svg>DarbyDesks</b><small>Independent research applications</small></header>
+<h1>Start with <em>a question.</em></h1><p>Choose a desk to explore its example or work with your own files. Each project runs independently. Download just the one you need.</p>
+<section><input id="find" type="search" placeholder="Search by question or desk…" aria-label="Search desks"><output id="out" for="find">9 desks</output></section>
+<div id="grid">
+<article><div><small>Time</small><small>01</small></div><h2>Signal Atlas</h2><strong>What evidence was available on a given date?</strong><p>Compare event dates with the dates records became known. Inspect connections by topic and source.</p><a href="https://github.com/darbybailey/darby-desk-signals" aria-label="View Signal Atlas on GitHub">View on GitHub ↗</a></article>
+<article><div><small>Sources</small><small>02</small></div><h2>Horizon Scan</h2><strong>Which sources need attention?</strong><p>Inspect source coverage and freshness before scheduling another collection.</p><a href="https://github.com/darbybailey/darby-desk-horizon" aria-label="View Horizon Scan on GitHub">View on GitHub ↗</a></article>
+<article><div><small>Science</small><small>03</small></div><h2>Materials &amp; Compounds</h2><strong>Which samples satisfy the constraints?</strong><p>Compare density, stiffness and cost, then inspect candidates and incomplete measurements.</p><a href="https://github.com/darbybailey/darby-desk-materials" aria-label="View Materials &amp; Compounds on GitHub">View on GitHub ↗</a></article>
+<article><div><small>Science</small><small>04</small></div><h2>Technical Briefs</h2><strong>Which passage supports a claim?</strong><p>Connect findings to their source passages and document the limits of the evidence.</p><a href="https://github.com/darbybailey/darby-desk-technical-briefs" aria-label="View Technical Briefs on GitHub">View on GitHub ↗</a></article>
+<article><div><small>Commerce</small><small>05</small></div><h2>Patents &amp; Business</h2><strong>What connects a filing to a patent event?</strong><p>Review patent families alongside corporate disclosures, jurisdictions and explicit links.</p><a href="https://github.com/darbybailey/darby-desk-patents" aria-label="View Patents &amp; Business on GitHub">View on GitHub ↗</a></article>
+<article><div><small>Civic</small><small>06</small></div><h2>Government</h2><strong>Which deadlines are approaching?</strong><p>Track public notices and dated actions across jurisdictions.</p><a href="https://github.com/darbybailey/darby-desk-government" aria-label="View Government on GitHub">View on GitHub ↗</a></article>
+<article><div><small>Civic</small><small>07</small></div><h2>Public Voice</h2><strong>Which concerns received a response?</strong><p>Follow a local issue from recorded public comments to the response.</p><a href="https://github.com/darbybailey/darby-desk-public-voice" aria-label="View Public Voice on GitHub">View on GitHub ↗</a></article>
+<article><div><small>Discovery</small><small>08</small></div><h2>Void Atlas</h2><strong>Where are the gaps in this collection?</strong><p>Find pairs of categories with few or no observations. Check coverage before interpreting an absence.</p><a href="https://github.com/darbybailey/darby-desk-void-atlas" aria-label="View Void Atlas on GitHub">View on GitHub ↗</a></article>
+<article><div><small>Maps</small><small>09</small></div><h2>Geographic Atlas</h2><strong>Where did observations occur over time?</strong><p>Replay dated geographic points and export a selected interval.</p><a href="https://github.com/darbybailey/darby-desk-geographic" aria-label="View Geographic Atlas on GitHub">View on GitHub ↗</a></article>
+</div><p hidden id="none">No matches. Try another word or clear the search.</p>
+<footer><span>Each desk has its own source, documentation and tests.</span><span>DarbyDesks · Apache 2.0</span></footer></main>
+<script>
+const search=document.getElementById('find'), cards=[...document.querySelectorAll('article')];
+search.addEventListener('input',()=>{
+ const terms=search.value.toLowerCase().trim().split(/\s+/);
+ let count=0;
+ for(const card of cards){card.hidden=!terms.every(term=>card.textContent.toLowerCase().includes(term));if(!card.hidden) count++}
+ document.getElementById('out').textContent=count+' of '+cards.length+' desks';
+ document.getElementById('none').hidden=count>0;
+});
+</script></body></html>
